@@ -1,0 +1,10 @@
+# Test OpenAgent Project Dependencies
+
+# Core SDK (install from GitHub)
+git+https://github.com/ChrisXHL/openagent-sdk.git
+
+# Optional: for web demo
+flask>=2.0.0
+
+# Optional: for api demo
+requests>=2.25.0
